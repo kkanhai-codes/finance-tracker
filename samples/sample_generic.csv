@@ -1,0 +1,8 @@
+date,description,payee,amount,category
+2025-08-01,Groceries - weekly,No Frills,-123.45,Groceries
+2025-08-03,Monthly rent,Landlord,-1600.00,Rent
+2025-08-04,Salary,Ceridian,3500.00,Income
+2025-08-08,Uber trip,Uber,-18.20,Transport
+2025-08-10,Restaurant dinner,Local Bistro,-64.80,Restaurants
+2025-08-15,GYM membership,FitCo,-49.99,Health
+2025-08-28,Freelance payment,Client Inc,900.00,Income
